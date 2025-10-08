@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Primary & Secondary Colors - Blue Ocean Theme -->
+    <color name="wellness_primary">#1976D2</color>
+    <color name="wellness_primary_dark">#0D47A1</color>
+    <color name="wellness_primary_light">#64B5F6</color>
+    <color name="wellness_secondary">#00BCD4</color>
+    <color name="wellness_secondary_dark">#0097A7</color>
+    <color name="wellness_secondary_light">#4DD0E1</color>
+    <color name="wellness_accent">#03DAC6</color>
+
+    <!-- Surface / Background - Blue Ocean Theme -->
+    <color name="wellness_background">#F5F7FA</color>
+    <color name="wellness_surface">#FFFFFF</color>
+    <color name="wellness_surface_variant">#E3F2FD</color>
+    <color name="wellness_surface_dim">#BBDEFB</color>
+    <color name="wellness_surface_bright">#FFFFFF</color>
+
+    <!-- Text - Blue Ocean Theme -->
+    <color name="wellness_text_primary">#1A237E</color>
+    <color name="wellness_text_secondary">#3949AB</color>
+    <color name="wellness_text_disabled">#9AA0A6</color>
+    <color name="wellness_text_inverse">#FFFFFF</color>
+
+    <!-- Status - Blue Ocean Theme -->
+    <color name="wellness_success">#00BCD4</color>
+    <color name="wellness_success_light">#B2EBF2</color>
+    <color name="wellness_warning">#FF9800</color>
+    <color name="wellness_warning_light">#FFE0B2</color>
+    <color name="wellness_error">#F44336</color>
+    <color name="wellness_error_light">#FFCDD2</color>
+    <color name="wellness_info">#1976D2</color>
+    <color name="wellness_info_light">#BBDEFB</color>
+
+    <!-- Mood Tracking - Blue Ocean Theme -->
+    <color name="mood_excellent">#00BCD4</color>
+    <color name="mood_good">#4DD0E1</color>
+    <color name="mood_neutral">#FFC107</color>
+    <color name="mood_bad">#FF9800</color>
+    <color name="mood_terrible">#F44336</color>
+
+    <!-- Habit Categories - Blue Ocean Theme -->
+    <color name="habit_health">#00BCD4</color>
+    <color name="habit_fitness">#1976D2</color>
+    <color name="habit_mental">#3F51B5</color>
+    <color name="habit_social">#FF5722</color>
+    <color name="habit_learning">#FF9800</color>
+    <color name="habit_productivity">#607D8B</color>
+    <color name="habit_creative">#E91E63</color>
+    <color name="habit_spiritual">#795548</color>
+
+    <!-- Sleep Tracking - Blue Ocean Theme -->
+    <color name="sleep_deep">#0D47A1</color>
+    <color name="sleep_light">#1976D2</color>
+    <color name="sleep_rem">#42A5F5</color>
+    <color name="sleep_awake">#90CAF9</color>
+
+    <!-- Exercise - Blue Ocean Theme -->
+    <color name="exercise_cardio">#F44336</color>
+    <color name="exercise_strength">#1976D2</color>
+    <color name="exercise_flexibility">#00BCD4</color>
+    <color name="exercise_balance">#FFC107</color>
+
+    <!-- Nutrition - Blue Ocean Theme -->
+    <color name="nutrition_protein">#1976D2</color>
+    <color name="nutrition_carbs">#F7931E</color>
+    <color name="nutrition_fat">#FFD700</color>
+    <color name="nutrition_fiber">#00BCD4</color>
+    <color name="nutrition_vitamins">#3F51B5</color>
+
+    <!-- Hydration - Blue Ocean Theme -->
+    <color name="hydration_optimal">#00BCD4</color>
+    <color name="hydration_good">#26C6DA</color>
+    <color name="hydration_moderate">#4DD0E1</color>
+    <color name="hydration_low">#80DEEA</color>
+    <color name="hydration_critical">#B2EBF2</color>
+
+    <!-- Progress - Blue Ocean Theme -->
+    <color name="progress_excellent">#00BCD4</color>
+    <color name="progress_good">#4DD0E1</color>
+    <color name="progress_fair">#FFC107</color>
+    <color name="progress_poor">#FF9800</color>
+    <color name="progress_bad">#F44336</color>
+
+    <!-- Chart - Blue Ocean Theme -->
+    <color name="chart_primary">#1976D2</color>
+    <color name="chart_secondary">#00BCD4</color>
+    <color name="chart_tertiary">#3F51B5</color>
+    <color name="chart_quaternary">#42A5F5</color>
+    <color name="chart_quinary">#FF9800</color>
+
+    <!-- Gradients - Blue Ocean Theme -->
+    <color name="gradient_start">#1976D2</color>
+    <color name="gradient_end">#00BCD4</color>
+    <color name="gradient_primary">#1976D2</color>
+    <color name="gradient_secondary">#00BCD4</color>
+    <color name="gradient_wellness_start">#1976D2</color>
+    <color name="gradient_wellness_end">#00BCD4</color>
+
+    <!-- Modern Accents - Blue Ocean Theme -->
+    <color name="modern_accent">#1976D2</color>
+    <color name="modern_secondary">#00BCD4</color>
+    <color name="modern_tertiary">#42A5F5</color>
+
+    <!-- Alpha Variants - White -->
+    <color name="white_10">#1AFFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="white_40">#66FFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_90">#E6FFFFFF</color>
+
+    <!-- Alpha Variants - Black -->
+    <color name="black_10">#1A000000</color>
+    <color name="black_20">#33000000</color>
+    <color name="black_30">#4D000000</color>
+    <color name="black_40">#66000000</color>
+    <color name="black_50">#80000000</color>
+    <color name="black_60">#99000000</color>
+    <color name="black_70">#B3000000</color>
+    <color name="black_80">#CC000000</color>
+    <color name="black_90">#E6000000</color>
+
+    <!-- Alpha Variants - Primary - Blue Ocean Theme -->
+    <color name="wellness_primary_10">#1A1976D2</color>
+    <color name="wellness_primary_20">#331976D2</color>
+    <color name="wellness_primary_30">#4D1976D2</color>
+    <color name="wellness_primary_40">#661976D2</color>
+    <color name="wellness_primary_50">#801976D2</color>
+</resources>

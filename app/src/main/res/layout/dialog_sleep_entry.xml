@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+        <!-- Bedtime -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="Bedtime"
+            app:startIconDrawable="@drawable/clock"
+            app:boxStrokeColor="@color/wellness_primary"
+            app:boxBackgroundColor="@android:color/white"
+            app:hintTextColor="@color/wellness_primary"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etBedtime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="HH:mm (e.g., 23:00)"
+                android:inputType="time"
+                android:maxLines="1"
+                android:textColor="@color/wellness_text_primary"
+                android:textColorHint="@color/wellness_text_secondary"
+                tools:text="23:00" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Wake Time -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="Wake Time"
+            app:startIconDrawable="@drawable/clock"
+            app:boxStrokeColor="@color/wellness_primary"
+            app:boxBackgroundColor="@android:color/white"
+            app:hintTextColor="@color/wellness_primary"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etWakeTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="HH:mm (e.g., 07:00)"
+                android:inputType="time"
+                android:maxLines="1"
+                android:textColor="@color/wellness_text_primary"
+                android:textColorHint="@color/wellness_text_secondary"
+                tools:text="07:00" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Sleep Quality -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Sleep Quality"
+            android:textColor="@color/wellness_text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <RatingBar
+            android:id="@+id/etSleepQuality"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:layout_gravity="center"
+            android:numStars="5"
+            android:rating="3"
+            android:stepSize="1"
+            android:progressTint="@color/wellness_primary"
+            android:secondaryProgressTint="@color/wellness_primary"
+            style="?android:attr/ratingBarStyle" />
+
+        <!-- Notes -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Notes (Optional)"
+            app:startIconDrawable="@drawable/ic_edit"
+            app:boxStrokeColor="@color/wellness_primary"
+            app:boxBackgroundColor="@android:color/white"
+            app:hintTextColor="@color/wellness_primary"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etNotes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="3"
+                android:hint="How was your sleep?"
+                android:textColor="@color/wellness_text_primary"
+                android:textColorHint="@color/wellness_text_secondary"
+                tools:text="Had a great night's sleep, no interruptions" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+</LinearLayout>

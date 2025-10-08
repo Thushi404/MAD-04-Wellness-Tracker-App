@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.sliit.habitapp.DashboardFragment"
+        android:label="Dashboard" />
+
+    <fragment
+        android:id="@+id/habitsFragment"
+        android:name="com.sliit.habitapp.HabitsFragment"
+        android:label="Habits" />
+
+    <fragment
+        android:id="@+id/moodFragment"
+        android:name="com.sliit.habitapp.MoodFragmentEnhanced"
+        android:label="Mood" />
+
+    <fragment
+        android:id="@+id/reportsFragment"
+        android:name="com.sliit.habitapp.ReportsFragment"
+        android:label="Reports" />
+
+    <fragment
+        android:id="@+id/moreFragment"
+        android:name="com.sliit.habitapp.MoreFragment"
+        android:label="More" />
+
+    <!-- Additional fragments accessible through More section -->
+    <fragment
+        android:id="@+id/sleepFragment"
+        android:name="com.sliit.habitapp.SleepFragment"
+        android:label="Sleep" />
+
+    <fragment
+        android:id="@+id/exerciseFragment"
+        android:name="com.sliit.habitapp.ExerciseFragment"
+        android:label="Exercise" />
+
+    <fragment
+        android:id="@+id/hydrationFragment"
+        android:name="com.sliit.habitapp.HydrationFragment"
+        android:label="Hydration" />
+
+    </navigation>
+
